@@ -1,0 +1,10 @@
+langchain
+sentence-transformers
+chromadb
+pypdf
+docx2txt
+unstructured
+python-dotenv
+numpy
+pandas
+tiktoken
